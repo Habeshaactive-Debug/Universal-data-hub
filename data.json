@@ -8,13 +8,13 @@
     },
     "crypto_markets": {
         "bitcoin": {
-            "eur": 41143
+            "eur": 41203
         },
         "ethereum": {
-            "eur": 1282.82
+            "eur": 1266.2
         },
         "solana": {
-            "eur": 51.66
+            "eur": 50.67
         }
     },
     "remote_jobs": {
