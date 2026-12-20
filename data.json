@@ -8,10 +8,10 @@
     },
     "crypto_markets": {
         "bitcoin": {
-            "eur": 43569
+            "eur": 43870
         },
         "ethereum": {
-            "eur": 1442.72
+            "eur": 1453.78
         },
         "solana": {
             "eur": 56.59
